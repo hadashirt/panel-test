@@ -26,7 +26,7 @@
     "@astrojs/react": "^4.3.0",
     "@types/react": "^18.3.1",
     "@types/react-dom": "^18.3.1",
-    "@wix/cli": "^1.1.135",
+    "@wix/cli": "https://cdn.dev.wixpress.com/@wix/cli/c530418edfc3ff221fd4be710a8d707f2a69fac10a81a92394672f02.tar.gz",
     "@wix/sdk-types": "^1.0.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
